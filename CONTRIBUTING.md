@@ -9,6 +9,7 @@ PM Evidence contributions are welcome as small, reviewable changes. Include the 
 3. Run the offline tests and repository validator from the root. Strict validation also requires Node, PyYAML and the Claude Code CLI. The upstream private-name list belongs to upstream, and its checks are unavailable when the list is absent.
 
 ```sh
+python3 -B tools/test_pm.py
 python3 -B pm-evidence/eval/test_check.py
 VALIDATE_STRICT=1 python3 -B tools/validate.py
 ```

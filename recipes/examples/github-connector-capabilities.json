@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "interface": "github_connector",
+  "operations": {
+    "read_repository_metadata": "available",
+    "push_existing_repository": "unknown",
+    "create_repository": "unavailable"
+  }
+}
