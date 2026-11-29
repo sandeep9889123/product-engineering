@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "stage": "outcomes",
+  "items": [
+    {
+      "id": "V-COMPLETE",
+      "statement": "The pilot caused the increase in completion.",
+      "metric_id": "M-COMPLETE",
+      "status": "observed",
+      "claim_type": "causal",
+      "baseline": {
+        "source_id": "S-BASELINE",
+        "start": "2026-08-03",
+        "end": "2026-08-17",
+        "numerator": 40,
+        "denominator": 100,
+        "percent": 40
+      },
+      "followup": {
+        "source_id": "S-FOLLOWUP",
+        "start": "2026-08-24",
+        "end": "2026-09-07",
+        "numerator": 60,
+        "denominator": 120,
+        "percent": 50
+      },
+      "result": "threshold_met",
+      "limitations": [
+        "The two cohorts were not randomized. The welcome email also changed.",
+        "Aggregate counts cannot isolate workspaces where setup was delegated."
+      ],
+      "next_step": "Compare delegated and solo cohorts and verify email exposure before reviewing pilot expansion.",
+      "citations": [
+        {
+          "source_id": "S-FOLLOWUP",
+          "stance": "context",
+          "quote": "A welcome email change went live in the same period."
+        }
+      ]
+    }
+  ]
+}

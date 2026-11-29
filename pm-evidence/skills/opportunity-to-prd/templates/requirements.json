@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "stage": "requirements",
+  "items": [
+    {
+      "id": "R-HANDOFF",
+      "statement": "Allow an admin to copy a link that opens the next incomplete setup step for an existing authorized teammate.",
+      "opportunity_ids": [
+        "O-HANDOFF"
+      ],
+      "decision_state": "proposed",
+      "acceptance_criteria": [
+        "Given an eligible workspace with an incomplete setup step, copying the link opens that step for an authorized teammate.",
+        "A nonmember opening the link receives the normal access-denied response without workspace data.",
+        "A link to a completed or deleted step opens the setup checklist and identifies the current step, if any."
+      ],
+      "out_of_scope": [
+        "Invite or permission requests",
+        "New notification channels",
+        "Deployment outside the pilot population"
+      ],
+      "assumptions": [
+        "An existing teammate has the workspace role needed to open the step.",
+        "Getting to the right step reduces handoff friction."
+      ],
+      "citations": []
+    }
+  ]
+}

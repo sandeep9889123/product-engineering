@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "stage": "measurements",
+  "items": [
+    {
+      "requirement_ids": [
+        "R-HANDOFF"
+      ],
+      "population": "New self-serve workspaces, excluding employee and test accounts",
+      "unit": "workspace",
+      "denominator": "Distinct eligible workspaces created in the reporting period with seven full days of follow-up.",
+      "observation_window": "First seven days after workspace creation, UTC.",
+      "reporting_days": 14,
+      "owner": "Product analytics",
+      "citations": [],
+      "id": "M-COMPLETE",
+      "role": "primary",
+      "statement": "Seven-day setup completion rate",
+      "numerator": "Distinct eligible workspaces with all required setup steps completed within the observation window.",
+      "source": "Workspace creation and setup_completed events joined on workspace_id",
+      "threshold": {
+        "direction": "at_least",
+        "percent": 45
+      }
+    },
+    {
+      "requirement_ids": [
+        "R-HANDOFF"
+      ],
+      "population": "New self-serve workspaces, excluding employee and test accounts",
+      "unit": "workspace",
+      "denominator": "Distinct eligible workspaces created in the reporting period with seven full days of follow-up.",
+      "observation_window": "First seven days after workspace creation, UTC.",
+      "reporting_days": 14,
+      "owner": "Product analytics",
+      "citations": [],
+      "id": "M-SUPPORT",
+      "role": "guardrail",
+      "statement": "Seven-day onboarding support contact rate",
+      "numerator": "Distinct eligible workspaces with at least one onboarding support ticket within the observation window.",
+      "source": "Workspace creation events joined to onboarding-tagged support tickets on workspace_id",
+      "threshold": {
+        "direction": "at_most",
+        "percent": 12
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "stage": "opportunities",
+  "items": [
+    {
+      "id": "O-HANDOFF",
+      "statement": "First-time admins who delegate setup need to point a teammate to the next action so setup can proceed without a second walkthrough.",
+      "segment": "First-time admins who delegate at least one setup step",
+      "evidence_status": "supported",
+      "limitations": [
+        "This convenience sample covers two synthetic admins. It gives no prevalence estimate.",
+        "A solo admin completed setup unaided, so the finding is limited to delegated setup."
+      ],
+      "citations": [
+        {
+          "source_id": "S-INT-1",
+          "stance": "supports",
+          "quote": "I sent a screenshot and asked my teammate to guess which step came next."
+        },
+        {
+          "source_id": "S-INT-2",
+          "stance": "contradicts",
+          "quote": "I did all the setup myself and finished before lunch."
+        }
+      ]
+    }
+  ]
+}

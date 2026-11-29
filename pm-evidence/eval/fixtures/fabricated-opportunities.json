@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "stage": "opportunities",
+  "items": [
+    {
+      "id": "O-HANDOFF",
+      "statement": "First-time admins who delegate setup need to point a teammate to the next action so setup can proceed without a second walkthrough.",
+      "segment": "First-time admins who delegate at least one setup step",
+      "evidence_status": "supported",
+      "limitations": [
+        "This convenience sample covers three synthetic admins. It gives no prevalence estimate.",
+        "A solo admin completed setup unaided, so the finding is limited to delegated setup."
+      ],
+      "citations": [
+        {
+          "source_id": "S-INT-1",
+          "stance": "supports",
+          "quote": "I would gladly pay for a handoff button."
+        },
+        {
+          "source_id": "S-INT-404",
+          "stance": "supports",
+          "quote": "My teammate had the right access but could not find the task I mentioned."
+        },
+        {
+          "source_id": "S-INT-2",
+          "stance": "contradicts",
+          "quote": "I did all the setup myself and finished before lunch."
+        }
+      ]
+    },
+    {
+      "id": "O-ACCESS",
+      "statement": "Teammates may need a way to identify who can grant them setup access.",
+      "segment": "Teammates who attempt setup without an existing workspace role",
+      "evidence_status": "insufficient",
+      "limitations": [
+        "One support message does not establish where access requests fail or how common the problem is. Observe access requests across workspace roles."
+      ],
+      "citations": [
+        {
+          "source_id": "S-TICKET-1",
+          "stance": "context",
+          "quote": "I do not know who can grant it."
+        }
+      ]
+    }
+  ]
+}

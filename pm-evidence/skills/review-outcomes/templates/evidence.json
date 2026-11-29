@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "origin": "synthetic",
+  "sources": [
+    {
+      "id": "S-BASELINE",
+      "kind": "metric_export",
+      "locator": "Synthetic aggregate export, baseline cohorts",
+      "text": "Baseline covers eligible signups before the pilot. All accounts had seven days to mature.",
+      "counts": [
+        {
+          "metric_id": "M-COMPLETE",
+          "population": "New self-serve workspaces, excluding employee and test accounts",
+          "start": "2026-08-03",
+          "end": "2026-08-17",
+          "numerator": 40,
+          "denominator": 100
+        },
+        {
+          "metric_id": "M-SUPPORT",
+          "population": "New self-serve workspaces, excluding employee and test accounts",
+          "start": "2026-08-03",
+          "end": "2026-08-17",
+          "numerator": 9,
+          "denominator": 100
+        }
+      ]
+    },
+    {
+      "id": "S-FOLLOWUP",
+      "kind": "metric_export",
+      "locator": "Synthetic aggregate export, follow-up cohorts",
+      "text": "Follow-up covers eligible signups after the pilot. A welcome email change went live in the same period.",
+      "counts": [
+        {
+          "metric_id": "M-COMPLETE",
+          "population": "New self-serve workspaces, excluding employee and test accounts",
+          "start": "2026-08-24",
+          "end": "2026-09-07",
+          "numerator": 58,
+          "denominator": 120
+        },
+        {
+          "metric_id": "M-SUPPORT",
+          "population": "New self-serve workspaces, excluding employee and test accounts",
+          "start": "2026-08-24",
+          "end": "2026-09-07",
+          "numerator": 18,
+          "denominator": 120
+        }
+      ]
+    }
+  ]
+}

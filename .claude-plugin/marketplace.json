@@ -1,12 +1,11 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "product-engineering",
+  "name": "pm-evidence-toolkit",
   "version": "1.0.0",
-  "description": "38 agent skills from shipping three live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.",
+  "description": "42 agent skills in seven packs. Includes the upstream Product Engineering toolkit and four PM Evidence workflows for connecting research, requirements, measurement and outcomes.",
   "owner": {
-    "name": "Paweł Huryn",
-    "email": "pawel@productcompass.pm",
-    "url": "https://www.productcompass.pm"
+    "name": "sandeep9889123",
+    "url": "https://github.com/sandeep9889123"
   },
   "plugins": [
     {
@@ -44,6 +43,12 @@
       "description": "Edit AI-sounding work writing so it reads like a careful person wrote it, without changing what it says — or interview the writer and build the piece from their answers.",
       "source": "./work-humanizer",
       "category": "development"
+    },
+    {
+      "name": "pm-evidence",
+      "description": "Connect research, product requirements, measurement and outcome reviews with inspectable evidence and stable IDs.",
+      "source": "./pm-evidence",
+      "category": "productivity"
     }
   ]
 }
