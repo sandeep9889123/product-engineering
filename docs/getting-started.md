@@ -57,7 +57,7 @@ Both inputs must be readable UTF-8 `.json` regular files of at most 16 KiB. Dupl
 | --- | --- |
 | Linux, Python 3.12, installed Git and Node | Local smoke against an empty product directory. |
 | Linux, fake Git, Node, agent executables and `gh` | End-to-end CLI tests cover readiness, failure and redaction. Simulated responses exercise the GitHub parser. |
-| Linux and macOS, Python 3.9 | CI is configured to run the simulated CLI suite on both. macOS live-tool behavior is unverified. |
+| Ubuntu 24.04 and Intel macOS 15, Python 3.9 | CI is configured to run the simulated CLI suite on both. macOS live-tool behavior is unverified. |
 | Claude Code and Codex runtime, GitHub CLI live authentication, GitHub connector and cloud providers | Unverified by the feature tests. |
 
 Run the simulated suite with `python3 -B tools/test_pm.py`. Native Windows is outside the checker scope.

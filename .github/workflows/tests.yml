@@ -33,7 +33,8 @@ jobs:
   doctor:
     strategy:
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        # Python 3.9 builds exist for Ubuntu 24.04 and Intel macOS.
+        os: [ubuntu-24.04, macos-15-intel]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v5
