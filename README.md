@@ -9,6 +9,16 @@
 | `prd-to-measurement` | Primary and guardrail metrics with populations, denominators, windows and thresholds |
 | `review-outcomes` | Source-backed comparisons, guardrail status, limitations and a draft for the decision owner |
 
+## Check your product setup
+
+From the toolkit checkout, point `doctor` at a separate, existing product directory. An empty directory works for a new product.
+
+```sh
+python3 -I -B tools/pm.py doctor --project "../My web product"
+```
+
+The setup check runs offline by default and reports the Git and Node versions for the web-product recipe. The starting guide explains JSON output, the opt-in GitHub read probe and which packs to use after setup. [Start a product](docs/getting-started.md).
+
 ## Run the synthetic demo
 
 From the repository root, with Python 3.9 or later:

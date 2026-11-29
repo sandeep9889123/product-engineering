@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "id": "web-product",
+  "minimum_versions": {
+    "git": "2.39.0",
+    "node": "22.0.0"
+  }
+}
