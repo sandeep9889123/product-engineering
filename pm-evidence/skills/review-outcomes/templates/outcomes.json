@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "stage": "outcomes",
+  "items": [
+    {
+      "id": "V-COMPLETE",
+      "statement": "Setup completion increased between the synthetic periods and met the follow-up threshold.",
+      "metric_id": "M-COMPLETE",
+      "status": "observed",
+      "claim_type": "descriptive",
+      "baseline": {
+        "source_id": "S-BASELINE",
+        "start": "2026-08-03",
+        "end": "2026-08-17",
+        "numerator": 40,
+        "denominator": 100,
+        "percent": 40
+      },
+      "followup": {
+        "source_id": "S-FOLLOWUP",
+        "start": "2026-08-24",
+        "end": "2026-09-07",
+        "numerator": 58,
+        "denominator": 120,
+        "percent": 48.33
+      },
+      "result": "threshold_met",
+      "limitations": [
+        "The two cohorts were not randomized. The welcome email also changed.",
+        "Aggregate counts cannot isolate workspaces where setup was delegated."
+      ],
+      "next_step": "Compare delegated and solo cohorts and verify email exposure before reviewing pilot expansion.",
+      "citations": [
+        {
+          "source_id": "S-FOLLOWUP",
+          "stance": "context",
+          "quote": "A welcome email change went live in the same period."
+        }
+      ]
+    },
+    {
+      "id": "V-SUPPORT",
+      "statement": "The support cohort is still maturing.",
+      "metric_id": "M-SUPPORT",
+      "status": "insufficient",
+      "claim_type": "descriptive",
+      "limitations": [
+        "A change in support tags or account mix could explain some of the difference.",
+        "The aggregate does not attribute support contacts to the handoff link."
+      ],
+      "next_step": "Have the owner review pilot scope after auditing support tags and inspecting access-related tickets.",
+      "citations": [],
+      "missing_data": "Seven days of support events have not arrived for every follow-up workspace."
+    }
+  ]
+}

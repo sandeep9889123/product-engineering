@@ -27,3 +27,5 @@ jobs:
         env:
           VALIDATE_STRICT: "1"
         run: python -B tools/validate.py
+      - name: Check PM Evidence examples and regressions
+        run: python -B pm-evidence/eval/test_check.py

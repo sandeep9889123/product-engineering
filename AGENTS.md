@@ -2,6 +2,12 @@
 
 Instructions for any agent editing this repository (Claude Code reads it through `CLAUDE.md`). Readers who install the skills never need this file; it is how the collection stays good.
 
+## Scope of this fork
+
+The PM Evidence pack adds workflows, synthetic examples and offline checks to the inherited collection. The skill rules and applicable validation below also apply to new work. A synthetic scenario is a worked example. Only observed incidents can supply a receipt.
+
+The original owner's private source and leak files, release permissions, branding and external graphic sources belong to upstream. Run the strict validator using the public checks and disclose the absence of the upstream private list. Publish fork changes only with the fork maintainer's authorization. See [upstream provenance](docs/upstream.md) and [contribution instructions](CONTRIBUTING.md).
+
 ## What this is
 
 Agent skills for building and shipping apps with coding agents — Claude Code, Codex, Cursor, Grok and the rest. Public and free for everyone (owner, `2026-10-28`). Each top-level folder is one **plugin**, a pack for one job; each pack holds skills (`skills/<name>/SKILL.md`) and no commands: a workflow the user starts is a skill marked user-invoked (rule 7), because Codex does not load plugin commands (`2026-10-27`, Codex CLI 0.159.0). `.claude-plugin/marketplace.json` lists the packs. `README.md` is the reader's page.

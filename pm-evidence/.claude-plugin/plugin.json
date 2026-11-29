@@ -1,0 +1,11 @@
+{
+  "name": "pm-evidence",
+  "description": "Connect research, product requirements, measurement and outcome reviews with inspectable evidence and stable IDs.",
+  "author": {
+    "name": "sandeep9889123",
+    "url": "https://github.com/sandeep9889123"
+  },
+  "homepage": "https://github.com/sandeep9889123/product-engineering/tree/main/pm-evidence",
+  "license": "MIT",
+  "keywords": ["product-management", "user-research", "evidence", "requirements", "measurement"]
+}

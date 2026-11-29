@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "origin": "synthetic",
+  "sources": [
+    {
+      "id": "S-INT-1",
+      "kind": "interview",
+      "locator": "Synthetic recruitment notes, interview 1, lines 3–5",
+      "text": "Researcher: Tell me about setting up the workspace. Admin A: I sent a screenshot and asked my teammate to guess which step came next. We finished after they asked me to point out the right screen."
+    },
+    {
+      "id": "S-INT-2",
+      "kind": "interview",
+      "locator": "Synthetic recruitment notes, interview 2, lines 5–7",
+      "text": "Researcher: What got in your way? Admin B: I already knew which button to use. I did all the setup myself and finished before lunch."
+    },
+    {
+      "id": "S-INT-3",
+      "kind": "interview",
+      "locator": "Synthetic recruitment notes, interview 3, lines 4–5",
+      "text": "Researcher: What happened after you handed setup off? Admin C: My teammate had the right access but could not find the task I mentioned."
+    },
+    {
+      "id": "S-TICKET-1",
+      "kind": "support",
+      "locator": "Synthetic support sample, message 4",
+      "text": "When I opened the setup link, it said I needed access. I do not know who can grant it."
+    },
+    {
+      "id": "S-DECISION-1",
+      "kind": "decision",
+      "locator": "Synthetic pilot scope log, entry 1",
+      "text": "For the pilot, I approve copying a link to the next setup step for existing workspace members."
+    },
+    {
+      "id": "S-BASELINE",
+      "kind": "metric_export",
+      "locator": "Synthetic aggregate export, baseline cohorts",
+      "text": "Baseline covers eligible signups before the pilot. All accounts had seven days to mature.",
+      "counts": [
+        {
+          "metric_id": "M-COMPLETE",
+          "population": "New self-serve workspaces, excluding employee and test accounts",
+          "start": "2026-08-03",
+          "end": "2026-08-17",
+          "numerator": 40,
+          "denominator": 100
+        },
+        {
+          "metric_id": "M-SUPPORT",
+          "population": "New self-serve workspaces, excluding employee and test accounts",
+          "start": "2026-08-03",
+          "end": "2026-08-17",
+          "numerator": 9,
+          "denominator": 100
+        }
+      ]
+    },
+    {
+      "id": "S-FOLLOWUP",
+      "kind": "metric_export",
+      "locator": "Synthetic aggregate export, follow-up cohorts",
+      "text": "Follow-up covers eligible signups after the pilot. A welcome email change went live in the same period.",
+      "counts": [
+        {
+          "metric_id": "M-COMPLETE",
+          "population": "New self-serve workspaces, excluding employee and test accounts",
+          "start": "2026-08-24",
+          "end": "2026-09-07",
+          "numerator": 58,
+          "denominator": 120
+        },
+        {
+          "metric_id": "M-SUPPORT",
+          "population": "New self-serve workspaces, excluding employee and test accounts",
+          "start": "2026-08-24",
+          "end": "2026-09-07",
+          "numerator": 18,
+          "denominator": 120
+        }
+      ]
+    }
+  ]
+}
